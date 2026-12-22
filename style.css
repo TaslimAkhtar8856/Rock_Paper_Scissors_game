@@ -18,6 +18,7 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-shrink: 0;
 }
 .choice:hover {
     cursor: pointer;
@@ -28,6 +29,7 @@ img {
     width: 150px;
     object-fit: contain;
     border-radius: 50%;
+    display: block;
 }
 
 .choices {
@@ -36,6 +38,7 @@ img {
     align-items: center;
     gap: 3rem;
     margin-top: 4rem;
+    flex-wrap: wrap;
 
 }
 
